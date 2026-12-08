@@ -1,16 +1,19 @@
-# Развёртывание
+## Переменные среды Spring Boot
 
-## Необходимые сервисы
+Для подключения к базе данных PostgreSQL в рабочей среде приложение использует внешние переменные среды. 
+Spring Boot автоматически сопоставляет свойства из `application.properties` с переменными среды (в верхнем регистре, точки заменяются на подчеркивания).
 
-| Сервис | Назначение | Версия |
-|--------|-----------|--------|
-| JDK | среда выполнения | 17+ |
-| PostgreSQL | основная БД | 14+ |
-| Redis | кеш рекомендаций | 6+ |
-| Telegram Bot API | внешний сервис для бота | — |
+| Свойство в `application.properties` | Переменная среды |
+|-------------------------------------|------------------|
+| `spring.datasource.url` | `SPRING_DATASOURCE_URL` |
+| `spring.datasource.username` | `SPRING_DATASOURCE_USERNAME` |
+| `spring.datasource.password` | `SPRING_DATASOURCE_PASSWORD` |
 
-## Сборка JAR
+### Пример запуска с переменными среды (Linux/macOS)
 
 ```bash
-./mvnw clean package -DskipTests
-# результат: target/{app-name}-{version}.jar
+export SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/command_job_db
+export SPRING_DATASOURCE_USERNAME=postgres
+export SPRING_DATASOURCE_PASSWORD=postgres
+
+java -jar target/CommandJob-1.0-SNAPSHOT.jar
