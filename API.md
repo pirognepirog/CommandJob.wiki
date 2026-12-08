@@ -3,7 +3,7 @@
 Приложение предоставляет REST API для работы с рекомендациями и правилами. 
 Интерактивная документация (Swagger UI) доступна по адресу `/swagger-ui/index.html` при локальном запуске приложения.
 
-Спецификация OpenAPI (JSON) приложена к репозиторию в файле [openapi.json](ссылка_на_файл_в_репозитории).
+Спецификация OpenAPI (JSON) приложена к репозиторию в файле [openapi.json](https://github.com/pirognepirog/CommandJob/blob/master/src/main/java/commandJob/openapi.json).
 
 ## Обзор эндпоинтов
 
