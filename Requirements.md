@@ -1,4 +1,4 @@
-# Требования
+<img width="528" height="543" alt="dPBBIlj05CRtynI7hFx_HHTQwr8guiA585uUO4Z76CW59bCHHEW5r4MXu5eGyGLYQNNefRx2cJVop2I6jWiNBjfm9j_toyTtffafBbKxZbWaBXMe56GON2beXLBuAamJndsLIl3m1PSuCmFyfES8SzF3YPqzu1bSP49MmcTwiQ3V63zmOZfESCmJ7gnedgp2FEB23CqGJ1UrwJhY77D" src="https://github.com/user-attachments/assets/1731aca7-91ba-405f-977c-47b4eee68535" /># Требования
 
 ## User Stories
 
