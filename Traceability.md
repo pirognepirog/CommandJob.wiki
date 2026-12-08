@@ -1,4 +1,3 @@
-```markdown
 # Трассировка требований
 
 | ID | Описание (кратко) | Issue | MR / ветка | Статус |
@@ -14,4 +13,3 @@
 | NFR-01 | Время ответа | #20 | !23 / perf/cache-optimization | Done |
 | NFR-02 | Авторизация | #21 | !24 / feature/security | Done |
 | NFR-03 | Кеш в Redis | #22 | !25 / feature/redis-cache | Done |
-| ... | ... | ... | ... | ... |
