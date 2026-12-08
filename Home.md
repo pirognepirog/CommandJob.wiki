@@ -1,4 +1,4 @@
-# Сервис рекомендаций банковский системы
+# Сервис рекомендаций банковской системы
 
 **Стек технологий:** Java 17, Spring Boot 3.x, PostgreSQL, Redis (кеш), Telegram Bot API, Spring Data JPA, Springdoc OpenAPI.
 
